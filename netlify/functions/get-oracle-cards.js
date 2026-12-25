@@ -255,17 +255,6 @@ exports.handler = async function(event, context) {
         "moon_meaning": "We all have the light and the darkness within us, and in our explorations into the deeper darkness, we can easily lose sight of the light. We might even convince ourselves it's more comfortable and familiar in the darkness.\n\nThe light is our truth and where much of our power rests. Knowing why you're in pain is one thing, and being able to find peace within the pain is another.\n\nReclaiming the joy in your heart, while in pain, is when your mastery begins to take place. Holding and moving towards a vision that inspires joy takes courage when most of what you've known is pain. Hoping the darkness will leave can feel like a wish, but knowing that it is impermanent brings relief and even some peace. \n\nIs there a path or experience you desire, that you’re afraid to engage? Has your identity become too entrenched in your mastery of discomfort? Has healing through suffering become an ego trap? Is rejection of joy your protection from disappointment? \n\nThis is a message to take a moment to reconnect with your light and truth. Your power is there, especially when you're drowning in darkness." 
       },  
       {
-        "id": "curator",
-        "title": "The Curator",
-        "image_url": "https://images.squarespace-cdn.com/content/63851693a72d772add4d6c00/42552a41-8eb4-443f-b98d-c52ca740af08/curator.png",  
-        "time": "The Present",
-        "energy": "Discern",
-        "location": "Where you feel pulled",
-        "element": "Light",
-        "sun_meaning": "You’ve tasted and explored the richness of life, immersing yourself through a variety of experiences to be where you are today. Bravery and discernment are key qualities you utilize. Seasoned and comfortable in following inspiration, you’re meeting a new opportunity to expand once again. \n\nAt this stage, you may be embarking on something very new and may be wondering if this what you're supposed to be doing. For you, the answer is this - you have explored and experienced much, not just of your outer world but in how it’s re-sculpted your inner world, inspirations and perceptions. Sometimes after much effort, we get attached to having the final answer.\n\nOf course, that’s a trapping of the parts of ego that want safety through ease. The truth is that you’re constantly evolving, changing and shaping yourself, each change curated from the life experiences you’ve been brave to attend to. You’re a continual work in progress. Celebrate yourself as a great piece of living art.", 
-        "moon_meaning": "When self confidence and faith in self takes a hit, we can lose peace with where we are. This is a sign to take a broad view of where you’ve been and where you are today. A rich life is one where many textures have existed. Much like a song has pauses or big build-ups before your favorite bit, life too has its slow moments, its peaceful parts and the moments where experiences are less enjoyable. \n\nThis can simply mean we’re in a period of reflection, appreciation or re-evaluation. Maybe the next steps you take are meant to bring all your experiences together in one big crescendo where it all clicks?\n\nMaybe you’re moving into another set of events that bring you another flavor to add to your magical repertoire? Perhaps you’re simply being given the space you need to integrate all that occured before today. Or you are being challenged to re-evaluate how you exercise discernment in your choices, for your next adventure." 
-      },  
-      {
         "id": "oracle",
         "title": "The Oracle",
         "image_url": "https://images.squarespace-cdn.com/content/63851693a72d772add4d6c00/cc91f607-cc52-4094-a394-1a8c658a72a8/the+seer.png",
@@ -683,6 +672,50 @@ exports.handler = async function(event, context) {
         "sun_meaning": "The flames of rage are often spoken of in mutterings of fear, shame or aversion, as rage often leads to destruction.\n\nIn this case, anger in any form is coming through to purify an emotional system that has long rehearsed surpression.\n\nWhen fire has guidance and containment, it can be cleansing and purifying. If this oracle speaks to you, it's an encouragement to give long time anger a real, uncensored, outlet of full expression.\n\nThrough letting the flames burn as they feel, eventually a truth will roar up and begin a path to emotional lightness and freedom.",
         "moon_meaning": "Rage is never pleasant to experience as a recipient.\n\nIntense, unpredictable and potentially dangerous in some cases.\n\nIf one this oracle speaks for, struggling to contain their rage, the message is not to react, or fall into it.\n\nThe one in the cycle of rage has not yet decoded the true emotion underneath. It could be grief, sadness, or something else they're struggling to be with.\n\nIt's important to not take it personally so calm is easier to hold, and the rageful subject can have an easier time coming back to their truth.\n\nOf course, there's a line and when anger comes abuse, then safe departure is best." 
       }, // Update Nov 21
+      {
+        "id": "messenger",
+        "title": "The Cat is out of the bag",
+        "image_url": "https://images.squarespace-cdn.com/content/63851693a72d772add4d6c00/60b7967a-ceac-4083-8858-d5604a3c062e/Messenger.png",  
+        "time": "Now",
+        "energy": "Speak or Listen",
+        "location": "The",
+        "element": "Air",
+        "sun_meaning": "Positive news is coming to whomever this oracle was called for.\n\nIf another oracle is drawn to ask about the theme of the message, then the theme will be revealed.\n\nThis oracle also speaks that of an importance to clear communication channels so beneficial messages can come through.\n\nIt can also speak to one clearing whatever impedes their voice so truth can be spoken.",
+        "moon_meaning": "Be wary of miscommunication or words not spoken direct from the heart.\n\nThere are spoken words out of alignment with their root.\n\nIf this oracle was drawn for a particular person, it's worth them examining whether their intended speech or message is to spread pain (gossip), mis-articulated (miscommuincation) or hiding it's purest truth for a falsehood like 'appearances'."
+      }, // Update Dec 24
+      {
+        "id": "Eros",
+        "title": "Eros",
+        "image_url": "https://images.squarespace-cdn.com/content/63851693a72d772add4d6c00/7f7fa239-31d1-4306-a580-5e5b2780485d/2.png",  
+        "time": "The Present",
+        "energy": "Adore or devalue",
+        "location": "Another person",
+        "element": "Love",
+        "sun_meaning": "Intimacy is a true gift when chosen from truth as we get to experience someone's world in a rich, real way that reveals their heart and soul.\n\nWhomever this oracle represents are wanting this connection, or choosing to give it.\n\nThe authenticity desired in their connection is as deep as they're able to go, and with that comes a deeper love and sensitivity.\n\nIt deserves respect, care, tenderness and anything else in mutual desired expression. This is a moment for expanding joy and pleasure with another.",
+        "moon_meaning": "Deep intimacy requires a stable sense of trust, and a skillset to hold another when they're most fragile.\n\nAt the edges of our truth are our most gentle and tender parts and when fear is activated, we can revert to old patterns of hiding, or worst, acting outwardly, hurting those we actually care for.\n\nThe one this oracle speaks for may indeed have fallen into this pattern, or activated it in another.\n\nThe guidance here and now is to know that a delicate area was touched and compassion, patience, caring action, accountability and raw honesty is what is needed next.\n\nForcing change, denial of events or other forms of avoidance will do damage if engaged at this time." 
+      }, // Dec 24
+      {
+        "id": "luckycat",
+        "title": "Lucky Cat",
+        "image_url": "https://images.squarespace-cdn.com/content/63851693a72d772add4d6c00/41c15abd-e9ec-47ae-b76b-35fbafa88746/4.png",  
+        "time": "Eternity",
+        "energy": "Union or Isolation",
+        "location": "Everywhere",
+        "element": "Light",
+        "sun_meaning": "Great fortunes, synchronicities and beneficial forces greater than us all are present with the one this oracle speaks for.\n\nA wave of pleasing alignment is here, and the guidance is simply to acknowledge, be thankful and enjoy the receiving.\n\nThe oracle calls one to also to pay attention to synchronicities and follow where the heart is guided, for that will continue the flow of positive fortunes. The guidance speaks to riding this wave as long as one is able, and following the signals of the heart will assist that continuation.", 
+        "moon_meaning": "Sometimes we try too hard to force fate's hand to our favor, but the lessons and consequences of previous eras are still completing.\n\nThis message is to remain faithful that the shift in fortune will come, but not when forced.\n\nNature has its cycles as do our fortunes. Stay faithful and patient and it will come.\n\nThis is a time for tuning in, listening and completing lessons to clear the way for a new capacity to receive and hold the good things coming on the horizon.\n\n" 
+      },  // Dec 24 
+      {
+        "id": "9lives",
+        "title": "9 lives",
+        "image_url": "https://images.squarespace-cdn.com/content/63851693a72d772add4d6c00/42552a41-8eb4-443f-b98d-c52ca740af08/curator.png",  
+        "time": "The Present",
+        "energy": "Discern",
+        "location": "Where you feel pulled",
+        "element": "Light",
+        "sun_meaning": "This oracle speaks to the one who has reached the end of a challenging period, now embracing the skin of a new version of self.\n\nHaving tasted and explored many riches of life, immersing one's self through a variety of experiences - this one has come through much to be here today.\n\nBravery and discernment are key qualities utilized in this one's life. Seasoned and comfortable in following inspiration, this one is meeting a new opportunity to expand once again.\n\nAt this stage, one may be embarking on something very new and may be wondering if this what they're supposed to be doing. Sometimes after much effort, we get attached to having the final answer.\n\nOf course, that’s a trapping of the parts of ego that want safety through ease. The truth is that we are all constantly evolving, changing and shaping ourselves, each change curated from the life experiences that came before. You’re a continual work in progress. Celebrate yourself as a great piece of living art, who has and will live many lives in one.", 
+        "moon_meaning": "This is a sign to take a broad view of where you’ve been and where you are today. A rich life is one where many textures have existed.\n\nMuch like a song has pauses or big build-ups before your favorite bit, life too has its slow moments, its peaceful parts and the moments where experiences are less enjoyable.\n\nThis can simply mean we’re in a period of reflection, appreciation or re-evaluation. Maybe the next steps coming are meant to bring all life experiences together in one big crescendo where it all clicks? \n\nMaybe you’re moving into another set of events that bring you another flavor to add to your magical repertoire? Perhaps you’re simply being given the space you need to integrate all that occured before today. Or you are being challenged to re-evaluate how you exercise discernment in your choices, for your next adventure." 
+      },  // Dec 24 - delete original curator
     ];
   
     return {
